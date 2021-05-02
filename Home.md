@@ -16,7 +16,11 @@ The dataset should be in a standard **BLAST output** format with a few additiona
  
 ### Categorical barplots
 
-This script provides the number of separate taxonomic groups (x axis) within each family (y axis), and colored by some type of category.
+This section refers to the following script: 
+`family_categ_barplots_.R`
+
+The script contains two R functions, one that creates modular axis ticks and the main one that outputs the plot (plot.bar()). The plot.bar() function provides the number of separate taxonomic groups (x axis) within each family (y axis), and colored by some type of category.
+The script also includes a legend that contain information about the colors and categories of each family.
 
 For now the maximum number of categories is four. Future patches will include more. The colors are also set but can be changed in the sourcecode (search for "colindex" and change the colors manually on the colors vector). 
 
@@ -27,6 +31,12 @@ For now the maximum number of categories is four. Future patches will include mo
 * category: The category you wish to separate the bars for each taxonomic and finally the colors of each category.
 * n: This is the most redundant column that should be removed in later patches. For now it serves as a numerical form of the category column . Given that we can only have four categories, n should be one of the following values : -1, 0, 1, 2 . For example category A is assigned to -1, category 2 is assigned to -0 ect. 
 
-Below is an example when we plotted all our alignments for the Phylum "Chordata": 
+The command has the following syntax:
+`sapply(phylo.bar(p, leg.h=6, leg=TRUE))`
+where p is the phylum of interest, leg.h is the leg height (default is 6) and leg stands for legend aka whether to include a legend in the pplot or not (default is TRUE).
+Example of how to use the R function: 
+`sapply("Annelida", function(x) phylo.bar(x))`
+which will plot all the alignments for each family that corresponds to the Annelida phylum. It will include a legend in its regular position ( bottom right).
 
+Below is an example when we plotted all our alignments for the Phylum "Chordata": 
 ![image](https://user-images.githubusercontent.com/29709382/116818033-91be0f80-ab69-11eb-84a1-cee6b3a49d32.png)
