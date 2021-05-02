@@ -62,7 +62,7 @@ This R function creates a stacked barplot of the proportion of each phylum in or
 `aggplot(dataset, aggroup="acc", bygroup="phylum", fun.type=length, mt="")`
 
 Arguments:
-* `aggroup` is the quantified variable. Default is acc for accession number but it can also be for example be number of families per phylum as well. 
+* `aggroup` is the quantified variable. Default is "acc" for accession number but it can also be, for example, "family" to plot the number of families per phylum. 
 * `bygroup` is the categorical variable. Default is "phylum".
 * `funtype` function type or in what way should the quantified variable be aggregated. Default is "length" (aka total number of unique accession ids).
 * `mt` main title of the plot, default is empty (but it will still report the total number of entries). 
