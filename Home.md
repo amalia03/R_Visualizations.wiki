@@ -32,10 +32,14 @@ For now the maximum number of categories is four. Future patches will include mo
 * n: This is the most redundant column that should be removed in later patches. For now it serves as a numerical form of the category column . Given that we can only have four categories, n should be one of the following values : -1, 0, 1, 2 . For example category A is assigned to -1, category 2 is assigned to -0 ect. 
 
 The command has the following syntax:
+
 `sapply(phylo.bar(p, leg.h=6, leg=TRUE))`
+
 where p is the phylum of interest, leg.h is the leg height (default is 6) and leg stands for legend aka whether to include a legend in the pplot or not (default is TRUE).
 Example of how to use the R function: 
+
 `sapply("Annelida", function(x) phylo.bar(x))`
+
 which will plot all the alignments for each family that corresponds to the Annelida phylum. It will include a legend in its regular position ( bottom right).
 
 Below is an example when we plotted all our alignments for the Phylum "Chordata": 
