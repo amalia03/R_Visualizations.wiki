@@ -33,12 +33,12 @@ For now the maximum number of categories is four. Future patches will include mo
 
 The command has the following syntax:
 
-`sapply(phylo.bar(p, leg.h=6, leg=TRUE))`
+`phylo.bar(p, dataset, leg.h=6, leg=TRUE))`
 
-where p is the phylum of interest, leg.h is the leg height (default is 6) and leg stands for legend aka whether to include a legend in the pplot or not (default is TRUE).
+where p is the phylum of interest, dataset is the input dataset, leg.h is the leg height (default is 6) and leg stands for legend aka whether to include a legend in the pplot or not (default is TRUE).
 Example of how to use the R function: 
 
-`sapply("Annelida", function(x) phylo.bar(x))`
+`phylo.bar("Annelida", phyla_data)`
 
 which will plot all the alignments for each family that corresponds to the Annelida phylum. It will include a legend in its regular position ( bottom right).
 
