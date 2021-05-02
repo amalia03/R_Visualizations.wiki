@@ -37,7 +37,13 @@ The command has the following syntax:
 
 `phylo.bar(p, dataset, leg.h=6, leg=TRUE))`
 
-where p is the phylum of interest, dataset is the input dataset, leg.h is the leg height (default is 6) and leg stands for legend aka whether to include a legend in the pplot or not (default is TRUE).
+Arguements:
+
+* `p` the phylum of interest 
+* `dataset` the input dataset 
+* `leg.h` the leg height (default is 6) 
+* `leg` determines the inclusion of a legend (default is TRUE).
+
 Example of how to use the R function: 
 
 `phylo.bar("Annelida", phyla_data)`
@@ -48,9 +54,12 @@ An example when we plotted all our alignments for the Phylum "Chordata":
 
 ![image](https://user-images.githubusercontent.com/29709382/116818033-91be0f80-ab69-11eb-84a1-cee6b3a49d32.png)
 
-## Stacked phyla proportions plot
+## Stacked proportions of taxonomic content
 
-This R function creates a stacked barplot of the proportion of each phylum in order of abundance. The advantage of this plot is that, for entries with a very small number , the entry will be included on the right along with its respective percentage (see plot example below) instead of being illegibly squashed or removed alltogether.
+This section refers to the following script: 
+`phylum_stackplots.R`
+
+This R function creates a stacked barplot of the proportion of each phylum in order of abundance. The advantage of this plot is that, for entries with a very small number , the entry will be included on the right along with its respective percentage (see plot example below) instead of being illegibly squashed or removed all together.
 
 **Required columns**: 
 
