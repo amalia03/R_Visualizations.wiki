@@ -44,3 +44,11 @@ which will plot all the alignments for each family that corresponds to the Annel
 
 Below is an example when we plotted all our alignments for the Phylum "Chordata": 
 ![image](https://user-images.githubusercontent.com/29709382/116818033-91be0f80-ab69-11eb-84a1-cee6b3a49d32.png)
+
+## Stacked phyla proportions plot
+
+This R function creates a stacked barplot of the proportion of each phylum in order of abundance. The advantage of this plot is that, for entries with a very small number , the entry will be included on the right along with its respective percentage (see plot example below).
+
+ 
+
+![image](https://user-images.githubusercontent.com/29709382/116824298-bd50f200-ab89-11eb-8972-917769925829.png)
