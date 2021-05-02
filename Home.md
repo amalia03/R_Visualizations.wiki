@@ -12,16 +12,20 @@ This means that there are plenty of cases where the code should be manually modi
 
 ### Input data format 
 
-
-The dataset should be in the format of a standard **BLAST output** with a few additional columns that contain taxonomic information. The taxonomic information can either be retrieved by accessing and annotating each alignment using the NCBI's taxdump (here's a [link](https://github.com/amalia03/Extracting-superkingdom-information) on how we did this). More details about what columns are used for each plot are detailed below for each separate script.
+The dataset should be in a standard **BLAST output** format with a few additional columns that contain taxonomic information. If not already appended, the taxonomic information can be retrieved by accessing and annotating each alignment using the NCBI's taxdump (here's a [link](https://github.com/amalia03/Extracting-superkingdom-information) on how we did this). More details about what columns are used for each plot are detailed below for each separate script.
  
 ### Categorical barplots
+
+This script provides the number of separate taxonomic groups (x axis) within each family (y axis), and colored by some type of category.
+
+For now the maximum number of categories is four. Future patches will include more. The colors are also set but can be changed in the sourcecode (search for "colindex" and change the colors manually on the colors vector). 
 
 **Required columns**: 
 * phylum: The phylum of the aligned entry.
 * family: The family of the aligned entry.
 * acc: The NCBI accession ID of the aligned entry. 
 * category: The category you wish to separate the bars for each taxonomic and finally the colors of each category.
+* n: This is the most redundant column that should be removed in later patches. For now it serves as a numerical form of the category column . Given that we can only have four categories, n should be one of the following values : -1, 0, 1, 2 . For example category A is assigned to -1, category 2 is assigned to -0 ect. 
 
 Below is an example when we plotted all our alignments for the Phylum "Chordata": 
 
